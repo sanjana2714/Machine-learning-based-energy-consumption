@@ -1,0 +1,8 @@
+{
+    "python.defaultInterpreterPath": "c:\\Users\\sredd\\OneDrive\\Desktop\\project\\.venv\\Scripts\\python.exe",
+    "python.analysis.extraPaths": [
+        "c:\\Users\\sredd\\OneDrive\\Desktop\\project",
+        "c:\\Users\\sredd\\OneDrive\\Desktop\\project\\api",
+        "c:\\Users\\sredd\\OneDrive\\Desktop\\project\\src"
+    ]
+}
