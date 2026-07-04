@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+.vscode/
+.DS_Store
+node_modules/
+dist/
+build/
+*.joblib
